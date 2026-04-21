@@ -1,0 +1,48 @@
+{
+  "bsonType": "object",
+  "required": ["openid"],
+  "permission": {
+    "read": true,
+    "create": true,
+    "update": "doc._id == auth.uid",
+    "delete": false
+  },
+  "properties": {
+    "_id": {
+      "description": "ID，系统自动生成"
+    },
+    "openid": {
+      "bsonType": "string",
+      "description": "微信用户openid",
+      "trim": "both"
+    },
+    "nickname": {
+      "bsonType": "string",
+      "description": "微信昵称",
+      "trim": "both"
+    },
+    "avatar": {
+      "bsonType": "string",
+      "description": "微信头像地址",
+      "trim": "both"
+    },
+    "role": {
+      "bsonType": "string",
+      "description": "角色：user / admin",
+      "enum": ["user", "admin"],
+      "defaultValue": "user"
+    },
+    "phone": {
+      "bsonType": "string",
+      "description": "手机号",
+      "trim": "both"
+    },
+    "create_time": {
+      "bsonType": "timestamp",
+      "description": "注册时间",
+      "defaultValue": {
+        "$env": "now"
+      }
+    }
+  }
+}

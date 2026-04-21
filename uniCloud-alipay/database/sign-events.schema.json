@@ -1,0 +1,52 @@
+{
+  "bsonType": "object",
+  "required": ["name", "fee"],
+  "permission": {
+    "read": true,
+    "create": false,
+    "update": false,
+    "delete": false
+  },
+  "properties": {
+    "_id": {
+      "description": "ID，系统自动生成"
+    },
+    "name": {
+      "bsonType": "string",
+      "description": "项目名称",
+      "trim": "both"
+    },
+    "fee": {
+      "bsonType": "int",
+      "description": "报名费用（单位：分）"
+    },
+    "code": {
+      "bsonType": "string",
+      "description": "项目编号（2位，用于准考证号生成）",
+      "trim": "both"
+    },
+    "status": {
+      "bsonType": "string",
+      "description": "状态：active / disabled",
+      "enum": ["active", "disabled"],
+      "defaultValue": "active"
+    },
+    "sort_order": {
+      "bsonType": "int",
+      "description": "排序权重",
+      "defaultValue": 0
+    },
+    "is_required": {
+      "bsonType": "bool",
+      "description": "是否为必考项目（true=必考，不可删除）",
+      "defaultValue": false
+    },
+    "create_time": {
+      "bsonType": "timestamp",
+      "description": "创建时间",
+      "defaultValue": {
+        "$env": "now"
+      }
+    }
+  }
+}

@@ -1,0 +1,165 @@
+{
+	"pages": [
+		{
+			"path": "pages/index/index",
+			"style": {
+				"navigationBarTitleText": "赛事详情",
+				"navigationBarBackgroundColor": "#ffffff"
+			}
+		},
+		{
+			"path": "pages/register/confirm",
+			"style": {
+				"navigationBarTitleText": "参赛须知",
+				"navigationBarBackgroundColor": "#ffffff"
+			}
+		},
+		{
+			"path": "pages/register/promise-personal",
+			"style": {
+				"navigationBarTitleText": "个人参赛承诺书",
+				"navigationBarBackgroundColor": "#ffffff"
+			}
+		},
+		{
+			"path": "pages/register/promise-health",
+			"style": {
+				"navigationBarTitleText": "健康安全承诺书",
+				"navigationBarBackgroundColor": "#ffffff"
+			}
+		},
+		{
+			"path": "pages/register/detail",
+			"style": {
+				"navigationBarTitleText": "比赛详情",
+				"navigationBarBackgroundColor": "#ffffff"
+			}
+		},
+		{
+			"path": "pages/register/register",
+			"style": {
+				"navigationBarTitleText": "赛事报名",
+				"navigationBarBackgroundColor": "#ffffff"
+			}
+		},
+		{
+			"path": "pages/register/result",
+			"style": {
+				"navigationBarTitleText": "报名结果",
+				"navigationBarBackgroundColor": "#ffffff"
+			}
+		},
+		{
+			"path": "pages/payment/payment",
+			"style": {
+				"navigationBarTitleText": "缴费",
+				"navigationBarBackgroundColor": "#ffffff"
+			}
+		},
+		{
+			"path": "pages/ticket/ticket",
+			"style": {
+				"navigationBarTitleText": "准考证",
+				"navigationBarBackgroundColor": "#ffffff"
+			}
+		},
+		{
+			"path": "pages/admin/index",
+			"style": {
+				"navigationBarTitleText": "管理后台",
+				"navigationBarBackgroundColor": "#ffffff"
+			}
+		},
+		{
+			"path": "pages/admin/banner",
+			"style": {
+				"navigationBarTitleText": "图片管理",
+				"navigationBarBackgroundColor": "#ffffff"
+			}
+		},
+		{
+			"path": "pages/admin/search",
+			"style": {
+				"navigationBarTitleText": "报名查询",
+				"navigationBarBackgroundColor": "#ffffff"
+			}
+		},
+		{
+			"path": "pages/admin/registration-detail",
+			"style": {
+				"navigationBarTitleText": "报名详情",
+				"navigationBarBackgroundColor": "#ffffff"
+			}
+		},
+		{
+			"path": "pages/admin/scan",
+			"style": {
+				"navigationBarTitleText": "扫码查询",
+				"navigationBarBackgroundColor": "#ffffff"
+			}
+		},
+		{
+			"path": "pages/admin/events",
+			"style": {
+				"navigationBarTitleText": "项目管理",
+				"navigationBarBackgroundColor": "#ffffff"
+			}
+		},
+		{
+			"path": "pages/admin/manual-register",
+			"style": {
+				"navigationBarTitleText": "手动报名",
+				"navigationBarBackgroundColor": "#ffffff"
+			}
+		},
+		{
+			"path": "pages/admin/event-images",
+			"style": {
+				"navigationBarTitleText": "赛事信息图片",
+				"navigationBarBackgroundColor": "#ffffff"
+			}
+		},
+		{
+			"path": "pages/admin/notice-images",
+			"style": {
+				"navigationBarTitleText": "参赛须知图片",
+				"navigationBarBackgroundColor": "#ffffff"
+			}
+		},
+		{
+			"path": "pages/admin/settings",
+			"style": {
+				"navigationBarTitleText": "赛事设置",
+				"navigationBarBackgroundColor": "#ffffff"
+			}
+		},
+		{
+			"path": "pages/admin/schools",
+			"style": {
+				"navigationBarTitleText": "学校管理",
+				"navigationBarBackgroundColor": "#ffffff"
+			}
+		},
+		{
+			"path": "pages/score/score",
+			"style": {
+				"navigationBarTitleText": "成绩查询",
+				"navigationBarBackgroundColor": "#ffffff"
+			}
+		},
+		{
+			"path": "pages/admin/scores",
+			"style": {
+				"navigationBarTitleText": "成绩管理",
+				"navigationBarBackgroundColor": "#ffffff"
+			}
+		}
+	],
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "赛事报名",
+		"navigationBarBackgroundColor": "#ffffff",
+		"backgroundColor": "#F5F5F5"
+	},
+	"uniIdRouter": {}
+}

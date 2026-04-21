@@ -1,0 +1,10 @@
+{
+  "wechat": {
+    "appid": "YOUR_WECHAT_APPID",
+    "secret": "YOUR_WECHAT_APP_SECRET",
+    "mchId": "YOUR_WECHAT_MCH_ID",
+    "apiKey": "YOUR_WECHAT_API_KEY",
+    "notifyUrl": "https://your-domain.com/sign-payment",
+    "subscribeTemplateId": "YOUR_SUBSCRIBE_TEMPLATE_ID"
+  }
+}

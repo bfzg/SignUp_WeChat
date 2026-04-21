@@ -1,0 +1,132 @@
+{
+  "bsonType": "object",
+  "required": ["openid", "name", "gender", "school", "phone", "id_card"],
+  "permission": {
+    "read": "doc.openid == auth.openid",
+    "create": true,
+    "update": false,
+    "delete": false
+  },
+  "properties": {
+    "_id": {
+      "description": "ID，系统自动生成"
+    },
+    "openid": {
+      "bsonType": "string",
+      "description": "微信用户openid"
+    },
+    "ticket_no": {
+      "bsonType": "string",
+      "description": "准考证号"
+    },
+    "name": {
+      "bsonType": "string",
+      "description": "姓名",
+      "trim": "both"
+    },
+    "gender": {
+      "bsonType": "string",
+      "description": "性别：male / female",
+      "enum": ["male", "female"]
+    },
+    "clothes_size": {
+      "bsonType": "string",
+      "description": "衣服尺码（如 S/M/L/XL/2XL）",
+      "trim": "both"
+    },
+    "school": {
+      "bsonType": "string",
+      "description": "所属学校",
+      "trim": "both"
+    },
+    "phone": {
+      "bsonType": "string",
+      "description": "电话",
+      "trim": "both"
+    },
+    "id_card": {
+      "bsonType": "string",
+      "description": "身份证号（AES加密存储）"
+    },
+    "avatar_url": {
+      "bsonType": "string",
+      "description": "个人照片（云存储 fileID，可选）"
+    },
+    "id_card_hash": {
+      "bsonType": "string",
+      "description": "身份证号SHA256哈希（用于判重查询）"
+    },
+    "required_event": {
+      "bsonType": "string",
+      "description": "必考项目名称（男：1000米，女：800米）"
+    },
+    "optional_events": {
+      "bsonType": "array",
+      "description": "选考项目数组（最多2项：掷实心球、立定跳远、1分钟跳绳、坐位体前屈）"
+    },
+    "event_name": {
+      "bsonType": "string",
+      "description": "所有报考项目汇总文本"
+    },
+    "personal_promise_signature": {
+      "bsonType": "string",
+      "description": "个人参赛承诺书签名图片（云存储 fileID）"
+    },
+    "health_promise_signature": {
+      "bsonType": "string",
+      "description": "健康安全承诺书签名图片（云存储 fileID）"
+    },
+    "is_sports_talent": {
+      "bsonType": "bool",
+      "description": "是否报考体育特长生",
+      "defaultValue": false
+    },
+    "payment_status": {
+      "bsonType": "string",
+      "description": "缴费状态：unpaid / paid / admin_free",
+      "enum": ["unpaid", "paid", "admin_free"],
+      "defaultValue": "unpaid"
+    },
+    "payment_order_no": {
+      "bsonType": "string",
+      "description": "微信支付订单号"
+    },
+    "payment_time": {
+      "bsonType": "timestamp",
+      "description": "缴费时间"
+    },
+    "payment_notice_sent": {
+      "bsonType": "bool",
+      "description": "缴费成功通知是否已发送",
+      "defaultValue": false
+    },
+    "payment_notice_time": {
+      "bsonType": "timestamp",
+      "description": "缴费成功通知发送时间"
+    },
+    "registered_by": {
+      "bsonType": "string",
+      "description": "报名方式：self / admin",
+      "enum": ["self", "admin"],
+      "defaultValue": "self"
+    },
+    "admin_id": {
+      "bsonType": "string",
+      "description": "管理员ID（管理员手动报名时记录）"
+    },
+    "create_time": {
+      "bsonType": "timestamp",
+      "description": "报名时间",
+      "defaultValue": {
+        "$env": "now"
+      }
+    },
+    "update_time": {
+      "bsonType": "timestamp",
+      "description": "更新时间",
+      "defaultValue": {
+        "$env": "now"
+      }
+    }
+  }
+}

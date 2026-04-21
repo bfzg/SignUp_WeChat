@@ -1,0 +1,36 @@
+{
+	"bsonType": "object",
+	"required": ["name"],
+	"permission": {
+		"read": true,
+		"create": false,
+		"update": false,
+		"delete": false
+	},
+	"properties": {
+		"_id": {
+			"description": "ID"
+		},
+		"name": {
+			"bsonType": "string",
+			"description": "学校名称"
+		},
+		"sort_order": {
+			"bsonType": "int",
+			"description": "排序权重"
+		},
+		"status": {
+			"bsonType": "string",
+			"enum": ["active", "disabled"],
+			"description": "状态"
+		},
+		"created_at": {
+			"bsonType": "timestamp",
+			"description": "创建时间"
+		},
+		"updated_at": {
+			"bsonType": "timestamp",
+			"description": "更新时间"
+		}
+	}
+}

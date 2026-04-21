@@ -1,0 +1,14 @@
+{
+    "name": "function-gailuop",
+    "dependencies": [],
+    "extensions": {
+        "uni-cloud-jql": {}
+    },
+    "cloudfunction-config": {
+        "memorySize": 512,
+        "timeout": 60,
+        "triggers": [],
+        "path": "/xingyayi",
+        "runtime": "Nodejs18"
+    }
+}

@@ -1,0 +1,66 @@
+{
+  "bsonType": "object",
+  "required": ["ticket_no", "name", "event_name", "score"],
+  "permission": {
+    "read": true,
+    "create": false,
+    "update": false,
+    "delete": false
+  },
+  "properties": {
+    "_id": {
+      "description": "ID，系统自动生成"
+    },
+    "ticket_no": {
+      "bsonType": "string",
+      "description": "准考证号（关联 sign-registrations）"
+    },
+    "name": {
+      "bsonType": "string",
+      "description": "姓名（冗余存储）"
+    },
+    "school": {
+      "bsonType": "string",
+      "description": "学校（冗余存储）"
+    },
+    "gender": {
+      "bsonType": "string",
+      "description": "性别（冗余存储）",
+      "enum": ["male", "female"]
+    },
+    "event_name": {
+      "bsonType": "string",
+      "description": "项目名称（如：1000米、立定跳远）"
+    },
+    "score": {
+      "bsonType": "string",
+      "description": "成绩值（字符串，如 3'45\"、2.35m、156次）"
+    },
+    "rank": {
+      "bsonType": "int",
+      "description": "名次（可选）"
+    },
+    "sort_order": {
+      "bsonType": "int",
+      "description": "排序值（可选，数值越小越靠前，用于不同计量单位项目统一排序）"
+    },
+    "remark": {
+      "bsonType": "string",
+      "description": "备注（可选）"
+    },
+    "created_at": {
+      "bsonType": "timestamp",
+      "description": "创建时间",
+      "defaultValue": {
+        "$env": "now"
+      }
+    },
+    "updated_at": {
+      "bsonType": "timestamp",
+      "description": "更新时间",
+      "defaultValue": {
+        "$env": "now"
+      }
+    }
+  }
+}

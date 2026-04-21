@@ -1,0 +1,43 @@
+{
+  "bsonType": "object",
+  "required": ["image_url", "position"],
+  "permission": {
+    "read": true,
+    "create": false,
+    "update": false,
+    "delete": false
+  },
+  "properties": {
+    "_id": {
+      "description": "ID，系统自动生成"
+    },
+    "image_url": {
+      "bsonType": "string",
+      "description": "图片云存储地址",
+      "trim": "both"
+    },
+    "position": {
+      "bsonType": "string",
+      "description": "位置：top / bottom",
+      "enum": ["top", "bottom"]
+    },
+    "sort_order": {
+      "bsonType": "int",
+      "description": "排序权重",
+      "defaultValue": 0
+    },
+    "status": {
+      "bsonType": "string",
+      "description": "状态：active / disabled",
+      "enum": ["active", "disabled"],
+      "defaultValue": "active"
+    },
+    "create_time": {
+      "bsonType": "timestamp",
+      "description": "创建时间",
+      "defaultValue": {
+        "$env": "now"
+      }
+    }
+  }
+}
